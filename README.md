@@ -1,77 +1,101 @@
-<h1 align="center">Hi 👋, I'm [Your Name]</h1>
-<h3 align="center">[Your title, e.g., Aspiring Full Stack Developer | Student | Problem Solver]</h3>
+
+<h1 align="center">Hi 👋, I'm Logeshwaran</h1>
+<h3 align="center">AI/ML Engineer | Exploring Generative AI & Agentic AI</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://github.com/logeshimfo">
+    <img src="https://komarev.com/ghpvc/?username=logeshimfo&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
+  </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me
 
-- 🎓 I'm a [student / developer / etc.] at [college or company]
-- 🔭 I'm currently working on **[your current project]**
-- 🌱 I'm currently learning **[technology you're learning]**
-- 💬 Ask me about **[topics you can help with]**
-- 🤝 I'm looking to collaborate on **[types of projects]**
-- ⚡ Fun fact: [something interesting about you]
-
----
-
-## 🛠️ Technologies & Tools
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
-</p>
-
-**Backend & Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,mysql,mongodb,postgres" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,figma,postman" />
-</p>
+- 🎓 Computer Science Engineering graduate (2024).
+- 🤖 Interested in Machine Learning, Deep Learning and AI Engineering.
+- 🧠 Currently exploring LLMs, RAG and Agentic AI.
+- 🔬 Interested in applied AI research and real-world AI applications.
+- 💡 Building projects that combine AI research with practical engineering.
+- 📍 Based in India.
 
 ---
 
-## 📊 GitHub Stats
+### 🛠️ Tech Stack
+
+**Programming Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,sql" />
+</p>
+
+**AI / Machine Learning**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+</p>
+
+**AI Engineering & Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,vscode" />
+</p>
+
+**Currently Exploring**
+
+<p>
+<img src="https://skillicons.dev/icons?i=langchain" />
+</p>
+
+LLMs • RAG • Vector Databases • LangGraph • AI Agents
+
+---
+
+### 🚀 Featured Projects
+
+**1. Breast Cancer Prediction**
+
+- Machine Learning classification project.
+- Support Vector Machine (SVM).
+- Scikit-learn and Python.
+
+**2. Chronic Kidney Disease Prediction**
+
+- End-to-end machine learning project.
+- Data preprocessing and feature engineering.
+- Model evaluation and experiment tracking.
+
+---
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=logeshimfo&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=logeshimfo&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com?user=logeshimfo&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+### 🤝 Connect With Me
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Project 1](https://github.com/YOUR_USERNAME/project1) | Short description | Python, Flask |
-| [Project 2](https://github.com/YOUR_USERNAME/project2) | Short description | React, Node.js |
-
----
-
-## 📫 Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<p align="left">
+<a href="https://www.linkedin.com/in/logesh-waran-p-59824a211/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/logeshimfo" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+<a href="https://leetcode.com/u/logeshwaran67/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+</a>
 </p>
 
 ---
 
-<p align="center">⭐ Thanks for visiting my profile!</p>
+<p align="center">
+  <i>"Building intelligent systems, one experiment at a time."</i>
+</p>
