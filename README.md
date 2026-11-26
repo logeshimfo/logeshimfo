@@ -41,13 +41,17 @@
 <img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,vscode" />
 </p>
 
-**Currently Exploring**
 
-<p>
-<img src="https://skillicons.dev/icons?i=langchain" />
+### 🧠 Currently Exploring
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-0A7E8C?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vector_Databases-3776AB?style=for-the-badge&logo=pinecone&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agents-FF6F00?style=for-the-badge&logo=probot&logoColor=white" />
 </p>
 
-LLMs • RAG • Vector Databases • LangGraph • AI Agents
 
 ---
 
